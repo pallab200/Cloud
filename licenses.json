@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22 01:28:33",
+  "updated_at": "2026-11-22 01:43:12",
   "version": "2.0",
   "total_licenses": 1,
   "licenses": {
@@ -10,10 +10,11 @@
       "plan": "1_MONTH",
       "status": "ACTIVE",
       "revoked": false,
-      "issued_at": "2026-11-21",
-      "expires_at": "2026-12-21",
+      "issued_at": "2026-11-22",
+      "expires_at": "2026-12-22",
+      "key": "",
       "message": "এই লাইসেন্সটি কেন্দ্রীয়ভাবে স্থগিত/বাতিল করা হয়েছে (License remotely suspended by vendor)."
     }
   },
-  "signature": "4D4E23FA0B5DB2A3C0C94CAD24329E0E9F825C0074B0993E3F2B914DCBFB1963"
+  "signature": "05F28D174211412FCECC845F888397DC8AE700A2E722FA5E51CD90F215368E9E"
 }
