@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 01:31:52",
+  "updated_at": "2026-12-21 01:39:25",
   "version": "3.0",
   "total_licenses": 2,
   "licenses": {
@@ -21,11 +21,11 @@
       "plan": "1_MONTH",
       "status": "ACTIVE",
       "revoked": false,
-      "issued_at": "2026-11-22",
-      "expires_at": "2026-12-22",
+      "issued_at": "2026-12-21",
+      "expires_at": "2027-01-20",
       "message": ""
     }
   },
   "sig_alg": "ed25519",
-  "signature": "dqkuKPG-OiRLuAL28mU97U6SuiJcum_5RbKm9hrezMJXd-HMqI-Uq-gaS81HrH7f_fYwqcxhsMYZkRQUt3o-AQ=="
+  "signature": "OASmUQ8dLeNeJ5s-GQNVeGbLBkrpU7npFhENlL4BHZIAQ0bJGFj1oXAobWES22Hg00dwuFdFoVgHRoqxqRJ3CQ=="
 }
