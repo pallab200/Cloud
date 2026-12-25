@@ -1,0 +1,19 @@
+{
+  "product": "kindergarten",
+  "version": "1.0.0",
+  "release_name": "কিন্ডারগার্টেন স্কুল v1.0.0",
+  "release_notes": "",
+  "published_at": "2026-12-25T16:04:36Z",
+  "download_url": "https://github.com/pallab200/Cloud/releases/download/kindergarten-v1.0.0/KindergartenManager-Portable-1.0.0.exe",
+  "asset_name": "KindergartenManager-Portable-1.0.0.exe",
+  "asset_size": 17677312,
+  "sha256": "e73ab191bf715019289f2189eca062d885b76680113910f7149c6ed98a584889",
+  "setup": {
+    "download_url": "https://github.com/pallab200/Cloud/releases/download/kindergarten-v1.0.0/KindergartenManager-Setup-1.0.0.exe",
+    "asset_name": "KindergartenManager-Setup-1.0.0.exe",
+    "asset_size": 16267480,
+    "sha256": "b5a692af5b9cbaedce25698398f8f23c99ef74a68d44454595b791f66785bf32"
+  },
+  "sig_alg": "ed25519",
+  "signature": "hOxERcnx7vK_dsfSgAJGBqvL9deRUCSzxrhUylgeMuPsIc3Ms3dUUNLd0eRDR7ngiieyBU-MdX9dUK0P0xoBDQ=="
+}
