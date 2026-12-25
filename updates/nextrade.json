@@ -1,13 +1,13 @@
 {
   "product": "nextrade",
-  "version": "2.2.0",
-  "release_name": "NexTrade v2.2.0",
+  "version": "10.0.0",
+  "release_name": "দোকান ম্যানেজার v1.0.0",
   "release_notes": "",
-  "published_at": "2026-12-21T19:07:16Z",
-  "download_url": "https://github.com/pallab200/Cloud/releases/download/v2.2.0/NexTrade.exe",
+  "published_at": "2026-12-25T16:03:48Z",
+  "download_url": "https://github.com/pallab200/Cloud/releases/download/dokan-v1.0.0/NexTrade.exe",
   "asset_name": "NexTrade.exe",
-  "asset_size": 96155536,
-  "sha256": "b03992cf9303b83cfb7a3f8c27f39d1fa14bd2abfac7809cd4e2b1afad007481",
+  "asset_size": 86913024,
+  "sha256": "3d2edd11115c347a7d3149a7eb220de75e5a0719bba906d7679a03761b0362b0",
   "sig_alg": "ed25519",
-  "signature": "7qKftcJStt5cY8u6QLm3hYtBKLXatsGC8-U220KCyTOBMrQOqxhBmFeX_VWr1F6Rcloc3iW_fdw2WgVvt0VEDg=="
+  "signature": "bz3p53vGLsTWO1r6Bk7Vfh38PfC3jwOTxRJYctkcvQYGNSADc6XYIvkxdhCqqOrt4rt1xCAttJ1y-aWhBL_jAw=="
 }
