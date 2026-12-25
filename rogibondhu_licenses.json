@@ -1,0 +1,15 @@
+{
+  "product": "rogibondhu",
+  "updated_at": "2026-12-25 20:58:19",
+  "version": "1.0",
+  "licenses": {
+    "c377139e747d93aabbdd709dcdb6bd89dbdb3cf8dea3a023acb5c354532c007d": {
+      "issued_at": "2026-12-25 20:58:16",
+      "revoked": false,
+      "status": "ACTIVE",
+      "expires_at": "2027-01-09 23:59:59"
+    }
+  },
+  "sig_alg": "ed25519",
+  "signature": "auTWJW26Iph6CsFOEDgICdzy3tFSp2pvCSS7FKipFS4XS3XxA-9jhVnod7eFrI_tT91IOq0QYqhfrupryVALDw=="
+}
