@@ -1,0 +1,19 @@
+{
+  "product": "rogibondhu",
+  "version": "1.0.0",
+  "release_name": "রোগীবন্ধু v1.0.0",
+  "release_notes": "",
+  "published_at": "2026-12-25T16:06:14Z",
+  "download_url": "https://github.com/pallab200/Cloud/releases/download/rogibondhu-v1.0.0/RogiBondhu-Portable-1.0.0.exe",
+  "asset_name": "RogiBondhu-Portable-1.0.0.exe",
+  "asset_size": 17447424,
+  "sha256": "e319f6c862845c8d3133cfe2cdf32a63bd0332156fc2d662b0b689420aaaf1ad",
+  "setup": {
+    "download_url": "https://github.com/pallab200/Cloud/releases/download/rogibondhu-v1.0.0/RogiBondhu-Setup-1.0.0.exe",
+    "asset_name": "RogiBondhu-Setup-1.0.0.exe",
+    "asset_size": 16112213,
+    "sha256": "2104a92712901c348be819ef9776f67927ee6db32572913956109b8c8d82d9ab"
+  },
+  "sig_alg": "ed25519",
+  "signature": "tKAz0r8s7QUhvnom6SDEqWZ9-L3NRmhnL0y2BxbkjWm1lGuuu4D6Mf1W01wMtfS-GbUTK0ImxHSjOxrikUBpCw=="
+}
