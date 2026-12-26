@@ -1,0 +1,15 @@
+{
+  "product": "kindergarten",
+  "updated_at": "2026-12-26 14:06:41",
+  "version": "1.0",
+  "licenses": {
+    "0da4792fe282b45f5d119b3d979fe32ae5d7b6864545fe6610a4652a4ff88808": {
+      "issued_at": "2026-12-26 14:06:37",
+      "revoked": false,
+      "status": "ACTIVE",
+      "expires_at": "LIFETIME"
+    }
+  },
+  "sig_alg": "ed25519",
+  "signature": "r9ec4cXA6YG_BMc_TirB7YFgZWJ1wPszVRJqrULOwKrS0s-fQ1rj67_ydKtEZDODXqZy5ovLCbZTBkjUU6FtDA=="
+}
